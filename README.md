@@ -1,4 +1,4 @@
-#  Inventory Management System
+# FioRa Inventory Management System
 
 A modular inventory management system developed in **Python** using **SQLite**.  
 This project was built to practice object-oriented programming, database management, CRUD operations and modular software architecture.
