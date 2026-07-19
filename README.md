@@ -61,12 +61,6 @@ Move into the project
 cd inventory-management-system
 ```
 
-Create the database and administrator account
-
-```bash
-python iniciar_admin.py
-```
-
 Run the application
 
 ```bash
@@ -89,7 +83,7 @@ This project was created to improve my knowledge in:
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 Jonathan Menjivar
 
